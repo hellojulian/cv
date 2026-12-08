@@ -1,0 +1,29 @@
+/* Small native interactions layered over the original responsive layout. */
+html { scroll-behavior: smooth; scroll-padding-top: 32px; }
+:focus-visible { outline: 2px solid #2e90fa; outline-offset: 5px; }
+a { -webkit-tap-highlight-color: transparent; }
+a:hover { filter: brightness(1.12); }
+.cv-download-pending { border: 0; font: inherit; text-align: inherit; cursor: default !important; opacity: .65; }
+.cv-social-link { width: 24px; height: 24px; }
+[data-framer-name="Social Icons (New)"] { gap: 32px !important; }
+.framer-VWxRh.framer-ctvmro { width: 100% !important; height: auto !important; }
+.framer-VWxRh .framer-13nnoaa {
+  position: relative; top: auto; left: auto; width: 100%;
+  transform: none !important; padding: 0 0 12px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+}
+.framer-13nnoaa::-webkit-scrollbar { display: none; }
+.framer-slfuzb { scroll-snap-align: start; }
+.cv-carousel-controls { display: flex; gap: 8px; margin-top: 4px; }
+.cv-carousel-controls button {
+  display: grid; place-items: center; width: 36px; height: 36px;
+  border: 1px solid #303030; border-radius: 50%; background: #202020;
+  color: #fafafa; font: 24px/1 system-ui, sans-serif; cursor: pointer;
+}
+.cv-carousel-controls button:hover { background: #303030; }
+.cv-carousel-controls button:disabled { opacity: .35; cursor: default; }
+.framer-1rag9ut, .framer-yw7xzs-container { width: 100% !important; height: auto !important; }
+.framer-1rag9ut { max-width: none !important; }
+@media (min-width: 1200px) { #projects { width: 100% !important; max-width: 100% !important; } }
+.framer-1n6wozl[aria-current="location"] { background: #ffffff14; border-radius: 50%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
