@@ -3,7 +3,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 32px; }
 :focus-visible { outline: 2px solid #2e90fa; outline-offset: 5px; }
 a { -webkit-tap-highlight-color: transparent; }
 a:hover { filter: brightness(1.12); }
-.cv-download-pending { border: 0; font: inherit; text-align: inherit; cursor: default !important; opacity: .65; }
 .cv-social-link { width: 24px; height: 24px; }
 [data-framer-name="Social Icons (New)"] { gap: 32px !important; }
 .framer-VWxRh.framer-ctvmro { width: 100% !important; height: auto !important; }

@@ -72,13 +72,9 @@ def main():
         if text == 'studiohola.au':
             link['href'] = 'https://studiohola.au'
         if text == 'Download CV':
-            link.name = 'button'
-            link['type'] = 'button'
-            link['disabled'] = ''
-            link['aria-label'] = 'CV download coming soon'
-            link['title'] = 'CV download coming soon'
-            link['class'].append('cv-download-pending')
-            link.attrs.pop('href', None)
+            link['href'] = './assets/jules-conway-cv.pdf'
+            link['download'] = 'Jules-Conway-CV.pdf'
+            link['aria-label'] = 'Download CV (PDF)'
             link.attrs.pop('target', None)
         if link.get('target') == '_blank':
             link['rel'] = 'noopener noreferrer'
