@@ -2,7 +2,16 @@
 html { scroll-behavior: smooth; scroll-padding-top: 32px; }
 :focus-visible { outline: 2px solid #2e90fa; outline-offset: 5px; }
 a { -webkit-tap-highlight-color: transparent; }
-a:hover { filter: brightness(1.12); }
+/* Framer applied these hover variants through its runtime. Restore them in CSS;
+   !important overrides the captured default inline background/text colors. */
+a.framer-6tNCX { transition: background-color 180ms ease; }
+a.framer-6tNCX:is(:hover, :focus-visible) {
+  background-color: var(--token-7c18d885-3911-4b92-8b65-0360963f8eb5, rgba(255, 255, 255, .2)) !important;
+}
+#contact .framer-14kl3wq .framer-text { transition: color 180ms ease; }
+#contact a:is(:hover, :focus-visible) .framer-14kl3wq .framer-text {
+  color: var(--token-c688907e-c440-4ba5-8234-4183c55006d7, #fff) !important;
+}
 .cv-social-link { width: 24px; height: 24px; }
 [data-framer-name="Social Icons (New)"] { gap: 32px !important; }
 .framer-VWxRh.framer-ctvmro { width: 100% !important; height: auto !important; }
@@ -19,10 +28,13 @@ a:hover { filter: brightness(1.12); }
   border: 1px solid #303030; border-radius: 50%; background: #202020;
   color: #fafafa; font: 24px/1 system-ui, sans-serif; cursor: pointer;
 }
-.cv-carousel-controls button:hover { background: #303030; }
+.cv-carousel-controls button:not(:disabled):is(:hover, :focus-visible) { background: #303030; }
 .cv-carousel-controls button:disabled { opacity: .35; cursor: default; }
 .framer-1rag9ut, .framer-yw7xzs-container { width: 100% !important; height: auto !important; }
 .framer-1rag9ut { max-width: none !important; }
 @media (min-width: 1200px) { #projects { width: 100% !important; max-width: 100% !important; } }
 .framer-1n6wozl[aria-current="location"] { background: #ffffff14; border-radius: 50%; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  a.framer-6tNCX, #contact .framer-14kl3wq .framer-text { transition: none; }
+}
