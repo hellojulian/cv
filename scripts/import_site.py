@@ -90,8 +90,8 @@ def main():
         img.attrs.pop('sizes', None)
     soup.select_one('aside img')['alt'] = 'Jules Conway'
 
-    # Replace the desktop carousel's oversized invisible click surfaces with
-    # a native scroll region and compact, keyboard accessible controls.
+    # Replace the desktop carousel's oversized invisible click surfaces/masks
+    # with native scrolling and CSS edge fades defined in site.css.
     for el in soup.select('.framer-1q3g4sg, .framer-fcp4ur, #projects > [data-framer-name="Mask"], #projects > [data-framer-name="Blur Gradient (Left)"]'):
         el.decompose()
     carousel = soup.select_one('.framer-VWxRh')
@@ -113,9 +113,9 @@ def main():
         tag.decompose()
     stylesheet = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './styles.css'})
     soup.head.append(stylesheet)
-    override = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './site.css?v=2'})
+    override = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './site.css?v=3'})
     soup.head.append(override)
-    script = soup.new_tag('script', attrs={'src': './site.js', 'defer': ''})
+    script = soup.new_tag('script', attrs={'src': './site.js?v=3', 'defer': ''})
     soup.head.append(script)
 
     html = str(soup)

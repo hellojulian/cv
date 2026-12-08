@@ -5,9 +5,12 @@ const next = document.querySelector('[data-direction="next"]');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 if (track && previous && next) {
+  const carousel = track.closest('[role="region"]');
   const update = () => {
     previous.disabled = track.scrollLeft < 2;
     next.disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+    carousel.classList.toggle('cv-has-previous', !previous.disabled);
+    carousel.classList.toggle('cv-at-end', next.disabled);
   };
   const advance = (direction) => {
     const card = track.firstElementChild;

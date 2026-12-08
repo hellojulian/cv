@@ -12,6 +12,11 @@ a.framer-6tNCX:is(:hover, :focus-visible) {
 #contact a:is(:hover, :focus-visible) .framer-14kl3wq .framer-text {
   color: var(--token-c688907e-c440-4ba5-8234-4183c55006d7, #fff) !important;
 }
+#projects a.framer-roPjJ .framer-1s54yjo { transition: background-color 180ms ease; }
+#projects a.framer-roPjJ:is(:hover, :focus-visible) .framer-1s54yjo {
+  background-color: #1c1c1c !important;
+}
+#projects a.framer-roPjJ:focus-visible { outline-offset: -2px; border-radius: 16px; }
 .cv-social-link { width: 24px; height: 24px; }
 [data-framer-name="Social Icons (New)"] { gap: 32px !important; }
 .framer-VWxRh.framer-ctvmro { width: 100% !important; height: auto !important; }
@@ -32,9 +37,34 @@ a.framer-6tNCX:is(:hover, :focus-visible) {
 .cv-carousel-controls button:disabled { opacity: .35; cursor: default; }
 .framer-1rag9ut, .framer-yw7xzs-container { width: 100% !important; height: auto !important; }
 .framer-1rag9ut { max-width: none !important; }
-@media (min-width: 1200px) { #projects { width: 100% !important; max-width: 100% !important; } }
+@media (min-width: 1200px) {
+  #projects { width: 100% !important; max-width: 100% !important; }
+  /* Replace Framer's oversized masks with non-interactive edge fades.
+     They cover the cards only, leaving the carousel controls unobstructed. */
+  .framer-VWxRh::before, .framer-VWxRh::after {
+    content: ""; position: absolute; top: 0; height: 354px; z-index: 2;
+    pointer-events: none; transition: opacity 180ms ease;
+    -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  }
+  .framer-VWxRh::before {
+    left: 0; width: 70px; opacity: 0;
+    background: linear-gradient(to right, var(--token-92cb2615-d652-4fd6-a9fa-26dea3ba9e33, #0d0d0d), transparent);
+    -webkit-mask-image: linear-gradient(to right, #000, transparent);
+    mask-image: linear-gradient(to right, #000, transparent);
+  }
+  .framer-VWxRh::after {
+    right: 0; width: clamp(100px, 16vw, 205px);
+    background: linear-gradient(to left, var(--token-92cb2615-d652-4fd6-a9fa-26dea3ba9e33, #0d0d0d), transparent);
+    -webkit-mask-image: linear-gradient(to left, #000, transparent);
+    mask-image: linear-gradient(to left, #000, transparent);
+  }
+  .framer-VWxRh.cv-has-previous::before { opacity: 1; }
+  .framer-VWxRh.cv-at-end::after { opacity: 0; }
+}
 .framer-1n6wozl[aria-current="location"] { background: #ffffff14; border-radius: 50%; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  a.framer-6tNCX, #contact .framer-14kl3wq .framer-text { transition: none; }
+  a.framer-6tNCX, #contact .framer-14kl3wq .framer-text,
+  #projects a.framer-roPjJ .framer-1s54yjo,
+  .framer-VWxRh::before, .framer-VWxRh::after { transition: none; }
 }
