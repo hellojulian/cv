@@ -113,7 +113,7 @@ def main():
         tag.decompose()
     stylesheet = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './styles.css'})
     soup.head.append(stylesheet)
-    override = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './site.css'})
+    override = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './site.css?v=2'})
     soup.head.append(override)
     script = soup.new_tag('script', attrs={'src': './site.js', 'defer': ''})
     soup.head.append(script)
