@@ -30,9 +30,11 @@ a.framer-6tNCX:is(:hover, :focus-visible) {
 .cv-carousel-controls { display: flex; gap: 8px; margin-top: 4px; }
 .cv-carousel-controls button {
   display: grid; place-items: center; width: 36px; height: 36px;
+  box-sizing: border-box; padding: 0;
   border: 1px solid #303030; border-radius: 50%; background: #202020;
-  color: #fafafa; font: 24px/1 system-ui, sans-serif; cursor: pointer;
+  color: #fafafa; cursor: pointer;
 }
+.cv-carousel-controls svg { display: block; width: 24px; height: 24px; }
 .cv-carousel-controls button:not(:disabled):is(:hover, :focus-visible) { background: #303030; }
 .cv-carousel-controls button:disabled { opacity: .35; cursor: default; }
 .framer-1rag9ut, .framer-yw7xzs-container { width: 100% !important; height: auto !important; }

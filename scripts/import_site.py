@@ -109,7 +109,9 @@ def main():
     controls = soup.new_tag('div', attrs={'class': 'cv-carousel-controls'})
     for direction, label in [('previous', 'Previous project'), ('next', 'Next project')]:
         button = soup.new_tag('button', attrs={'type': 'button', 'data-direction': direction, 'aria-label': label, 'aria-controls': 'project-carousel', 'title': label})
-        button.string = '‹' if direction == 'previous' else '›'
+        icon = soup.new_tag('svg', attrs={'xmlns': 'http://www.w3.org/2000/svg', 'width': '24', 'height': '24', 'viewBox': '0 0 24 24', 'fill': 'none', 'stroke': 'currentColor', 'stroke-width': '2.5', 'aria-hidden': 'true', 'focusable': 'false'})
+        icon.append(soup.new_tag('path', attrs={'d': 'm14.5 7-5 5 5 5' if direction == 'previous' else 'm9.5 7 5 5-5 5'}))
+        button.append(icon)
         controls.append(button)
     carousel.append(controls)
 
@@ -118,7 +120,7 @@ def main():
         tag.decompose()
     stylesheet = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './styles.css'})
     soup.head.append(stylesheet)
-    override = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './site.css?v=3'})
+    override = soup.new_tag('link', attrs={'rel': 'stylesheet', 'href': './site.css?v=4'})
     soup.head.append(override)
     script = soup.new_tag('script', attrs={'src': './site.js?v=3', 'defer': ''})
     soup.head.append(script)
