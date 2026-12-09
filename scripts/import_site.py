@@ -88,6 +88,11 @@ def main():
     for img in soup.select('img'):
         img.attrs.pop('srcset', None)
         img.attrs.pop('sizes', None)
+    # Preserve the owner's replacement artwork when refreshing Framer content.
+    for img in soup.select('#projects a[href*="/work/daydreamer"] .framer-y5wng3 img'):
+        img['src'] = './assets/daydreamer-ipad-dark.jpg'
+        img['width'], img['height'] = '3000', '2129'
+        img['alt'] = 'Daydreamer holiday planner in dark mode on an iPad'
     soup.select_one('aside img')['alt'] = 'Jules Conway'
 
     # Replace the desktop carousel's oversized invisible click surfaces/masks
