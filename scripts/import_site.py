@@ -109,8 +109,9 @@ def main():
     controls = soup.new_tag('div', attrs={'class': 'cv-carousel-controls'})
     for direction, label in [('previous', 'Previous project'), ('next', 'Next project')]:
         button = soup.new_tag('button', attrs={'type': 'button', 'data-direction': direction, 'aria-label': label, 'aria-controls': 'project-carousel', 'title': label})
-        icon = soup.new_tag('svg', attrs={'xmlns': 'http://www.w3.org/2000/svg', 'width': '24', 'height': '24', 'viewBox': '0 0 24 24', 'fill': 'none', 'stroke': 'currentColor', 'stroke-width': '2.5', 'aria-hidden': 'true', 'focusable': 'false'})
-        icon.append(soup.new_tag('path', attrs={'d': 'm14.5 7-5 5 5 5' if direction == 'previous' else 'm9.5 7 5 5-5 5'}))
+        # Official Lucide chevrons; licence retained in assets/lucide-LICENSE.txt.
+        icon = soup.new_tag('svg', attrs={'xmlns': 'http://www.w3.org/2000/svg', 'class': 'lucide lucide-chevron-left' if direction == 'previous' else 'lucide lucide-chevron-right', 'width': '24', 'height': '24', 'viewBox': '0 0 24 24', 'fill': 'none', 'stroke': 'currentColor', 'stroke-width': '2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true', 'focusable': 'false'})
+        icon.append(soup.new_tag('path', attrs={'d': 'm15 18-6-6 6-6' if direction == 'previous' else 'm9 18 6-6-6-6'}))
         button.append(icon)
         controls.append(button)
     carousel.append(controls)
