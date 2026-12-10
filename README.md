@@ -34,24 +34,19 @@ I work from early concepts through to production, bringing design and engineerin
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://studiohola.au/work/daydreamer#hero"><img src="assets/daydreamer-ipad-dark.jpg" alt="Daydreamer product preview" width="100%"></a>
-<h3>Daydreamer</h3>
-<p>AI-powered travel planning and visual itineraries for macOS.</p>
-<a href="https://studiohola.au/work/daydreamer#hero">Case study</a> · <a href="https://github.com/hellojulian/daydreamer-site">GitHub</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://studiohola.au/work/vivid-studio#hero"><img src="assets/d62Pfs25HmuE2ibHbw2VCntcXY.jpg" alt="Vivid Studio product preview" width="100%"></a>
-<h3>Vivid Studio</h3>
-<p>A creative environment for AI generation, media management and video editing.</p>
-<a href="https://studiohola.au/work/vivid-studio#hero">Case study</a> · <a href="https://github.com/hellojulian/vivid-studio">GitHub</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://studiohola.au/work/vivid-flow#hero"><img src="assets/no186mmumc4925HEWfrsEhhE0.jpg" alt="Vivid Flow product preview" width="100%"></a>
-<h3>Vivid Flow</h3>
-<p>A visual workspace for AI ideation, moodboards and connected creative workflows.</p>
-<a href="https://studiohola.au/work/vivid-flow#hero">Case study</a> · <a href="https://github.com/hellojulian/vivid-flow">GitHub</a>
-</td>
+<td width="33%" align="left"><a href="https://studiohola.au/work/daydreamer#hero"><img src="assets/readme/daydreamer.svg" alt="Daydreamer product preview" width="100%"></a></td>
+<td width="33%" align="left"><a href="https://studiohola.au/work/vivid-studio#hero"><img src="assets/readme/vivid-studio.svg" alt="Vivid Studio product preview" width="100%"></a></td>
+<td width="33%" align="left"><a href="https://studiohola.au/work/vivid-flow#hero"><img src="assets/readme/vivid-flow.svg" alt="Vivid Flow product preview" width="100%"></a></td>
+</tr>
+<tr>
+<td valign="top"><strong>Daydreamer</strong><p>AI-powered travel planning and visual itineraries.</p></td>
+<td valign="top"><strong>Vivid Studio</strong><p>AI image generation, media management and video editing.</p></td>
+<td valign="top"><strong>Vivid Flow</strong><p>AI ideation, moodboards and connected creative workflows.</p></td>
+</tr>
+<tr>
+<td><a href="https://studiohola.au/work/daydreamer#hero">Case study</a> · <a href="https://github.com/hellojulian/daydreamer-site">GitHub</a></td>
+<td><a href="https://studiohola.au/work/vivid-studio#hero">Case study</a> · <a href="https://github.com/hellojulian/vivid-studio">GitHub</a></td>
+<td><a href="https://studiohola.au/work/vivid-flow#hero">Case study</a> · <a href="https://github.com/hellojulian/vivid-flow">GitHub</a></td>
 </tr>
 </table>
 
