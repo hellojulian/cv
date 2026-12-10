@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img.png" alt="Profile portrait" width="144">
+<img src="assets/readme/profile-rounded.svg" alt="Profile portrait" width="144">
 
 # Jules Conway
 
@@ -34,9 +34,9 @@ I work from early concepts through to production, bringing design and engineerin
 
 <table>
 <tr>
-<td width="33%" align="left"><a href="https://studiohola.au/work/daydreamer#hero"><img src="assets/readme/daydreamer.svg" alt="Daydreamer product preview" width="100%"></a></td>
-<td width="33%" align="left"><a href="https://studiohola.au/work/vivid-studio#hero"><img src="assets/readme/vivid-studio.svg" alt="Vivid Studio product preview" width="100%"></a></td>
-<td width="33%" align="left"><a href="https://studiohola.au/work/vivid-flow#hero"><img src="assets/readme/vivid-flow.svg" alt="Vivid Flow product preview" width="100%"></a></td>
+<td width="33%" align="left"><a href="https://studiohola.au/work/daydreamer#hero"><img src="assets/readme/daydreamer-rounded.svg" alt="Daydreamer product preview" width="100%"></a></td>
+<td width="33%" align="left"><a href="https://studiohola.au/work/vivid-studio#hero"><img src="assets/readme/vivid-studio-rounded.svg" alt="Vivid Studio product preview" width="100%"></a></td>
+<td width="33%" align="left"><a href="https://studiohola.au/work/vivid-flow#hero"><img src="assets/readme/vivid-flow-rounded.svg" alt="Vivid Flow product preview" width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top"><strong>Daydreamer</strong><p>AI-powered travel planning and visual itineraries.</p></td>
