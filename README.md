@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/FM52HuMNxK1mIwTnHRTcUVOWXk.png" alt="Profile portrait" width="144">
+<img src="assets/img.png" alt="Profile portrait" width="144">
 
 # Jules Conway
 
